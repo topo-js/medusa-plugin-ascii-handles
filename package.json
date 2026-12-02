@@ -1,6 +1,6 @@
 {
   "name": "@topo-js/medusa-plugin-ascii-handles",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plain ASCII handles (URL slugs) for Medusa 2 products, categories and collections: strips accents and odd characters from new ones and, once, from existing ones.",
   "license": "MIT",
   "author": "TOPO",
